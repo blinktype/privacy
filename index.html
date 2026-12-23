@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlinkType privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1c1f26; background: #fff; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 40px 0 8px; }
+  .date { color: #626a78; margin-top: 0; }
+  ul { padding-left: 22px; }
+  li { margin: 8px 0; }
+  code { font: 0.9em ui-monospace, Menlo, Consolas, monospace; background: #f0f2f5; padding: 1px 5px; border-radius: 4px; }
+  a { color: #1d4ed8; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e8ec; background: #14161a; }
+    .date { color: #9aa2b1; }
+    code { background: #262a31; }
+    a { color: #8ab4ff; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>BlinkType privacy policy</h1>
+<p class="date">Effective 22 December 2026</p>
+<p>BlinkType is a browser extension that expands short text shortcuts into longer text. It does not collect, sell or share your data. It works without an account and has no analytics and no advertising. What you save stays in your browser unless you turn on sync, and nothing is sent to BlinkType's author.</p>
+<h2>What BlinkType stores, and where</h2>
+<p>Everything below is kept in your browser's own extension storage on your computer.</p>
+<ul>
+  <li><strong>Your library.</strong> The snippets and presets you create or import, and their groups.</li>
+  <li><strong>Your settings.</strong> For example the shortcut prefix, the theme, and the sites where you turned BlinkType off.</li>
+  <li><strong>Usage counts.</strong> How many times each shortcut was inserted, when it was last used and how many characters that saved you. They put your most used shortcuts first in search and are shown on the Overview page. They do not record what you typed or which sites you visited, and they are not synced.</li>
+  <li><strong>Earlier versions and backups.</strong> Texts you replaced (90 days), shortcuts you deleted (30 days) and the last 10 automatic copies of your library, so you can go back. They are not synced.</li>
+</ul>
+<h2>Sync</h2>
+<p>Sync is off unless you turn it on. If you do, your library and settings are saved through the sync service built into your browser (Chrome Sync, Firefox Sync or Microsoft Edge sync) so they reach your other computers. That copy is held by your browser's maker under their privacy policy and your account with them. BlinkType's author cannot see it.</p>
+<h2>What BlinkType reads on web pages</h2>
+<ul>
+  <li><strong>The text field you are typing in.</strong> BlinkType looks at the word before the caret to see whether it is one of your shortcuts, and replaces it if so. In Google Docs, which does not use an ordinary text field, it follows the last few characters you typed instead. It does not read password fields.</li>
+  <li><strong>Text on the page, for presets.</strong> If you set a preset blank to "Find this on the page", BlinkType reads the page's text at the moment you expand that preset to fill the blank.</li>
+  <li><strong>Words on the page, for suggestions.</strong> Only if you turn on "Suggest words from the page" in Advanced. It is off by default.</li>
+  <li><strong>Text you select.</strong> Only when you ask for it: when you choose "Save as a snippet" from the right-click menu, or insert a shortcut that contains <code>{{selection}}</code>. When you search with text selected in a field, BlinkType notes that text so it can replace it and undo that.</li>
+  <li><strong>The clipboard.</strong> Only at the moment you expand a shortcut that contains <code>{{clipboard}}</code>, and only after you grant the clipboard permission. "Copy selected text", if you turn it on, writes your selection to the clipboard. It is off by default.</li>
+</ul>
+<p>All of this happens inside your browser. None of it is saved, except the text a shortcut inserts into the field you were typing in and a selection you choose to save as a snippet, and none of it is sent anywhere.</p>
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Storage</strong>: to keep your library and settings.</li>
+  <li><strong>Access to all websites</strong>: so shortcuts work in text fields on whichever site you are typing on.</li>
+  <li><strong>Scripting</strong>: to start working in tabs that were already open when the extension was installed or updated, and to read the selection you save as a snippet.</li>
+  <li><strong>Context menus</strong>: to add "Save as a snippet" to the right-click menu.</li>
+  <li><strong>Clipboard (optional)</strong>: asked for only if you use <code>{{clipboard}}</code>.</li>
+</ul>
+<h2>Deleting your data</h2>
+<p>Delete any snippet or preset from the popup or the dashboard. Copies of it stay in the history and backups described above until they expire. Removing the extension deletes everything it stored in that browser. If you used sync, turn it off or clear the extension's data in your browser's sync settings to remove the synced copy.</p>
+<h2>Children</h2>
+<p>BlinkType is a general-purpose tool and is not directed at children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy or about BlinkType: <a href="mailto:blinktype.support@gmail.com">blinktype.support@gmail.com</a></p>
+</main>
+</body>
+</html>
