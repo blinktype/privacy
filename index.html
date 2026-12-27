@@ -26,7 +26,7 @@
 <body>
 <main>
 <h1>BlinkType privacy policy</h1>
-<p class="date">Effective 22 December 2026</p>
+<p class="date">Effective 24 December 2026</p>
 <p>BlinkType is a browser extension that expands short text shortcuts into longer text. It does not collect, sell or share your data. It works without an account and has no analytics and no advertising. What you save stays in your browser unless you turn on sync, and nothing is sent to BlinkType's author.</p>
 <h2>What BlinkType stores, and where</h2>
 <p>Everything below is kept in your browser's own extension storage on your computer.</p>
@@ -43,7 +43,7 @@
   <li><strong>The text field you are typing in.</strong> BlinkType looks at the word before the caret to see whether it is one of your shortcuts, and replaces it if so. In Google Docs, which does not use an ordinary text field, it follows the last few characters you typed instead. It does not read password fields.</li>
   <li><strong>Text on the page, for presets.</strong> If you set a preset blank to "Find this on the page", BlinkType reads the page's text at the moment you expand that preset to fill the blank.</li>
   <li><strong>Words on the page, for suggestions.</strong> Only if you turn on "Suggest words from the page" in Advanced. It is off by default.</li>
-  <li><strong>Text you select.</strong> Only when you ask for it: when you choose "Save as a snippet" from the right-click menu, or insert a shortcut that contains <code>{{selection}}</code>. When you search with text selected in a field, BlinkType notes that text so it can replace it and undo that.</li>
+  <li><strong>Text you select.</strong> Only when you ask for it: when you choose "Save as a snippet" from the right-click menu, or insert a shortcut that contains <code>{{selection}}</code>. So that such a shortcut can quote text you highlighted before you clicked into a text box, BlinkType remembers the last text you highlighted on a page for one minute. It is held in that tab's memory only and is dropped once it has been used. When you search with text selected in a field, BlinkType notes that text so it can replace it and undo that.</li>
   <li><strong>The clipboard.</strong> Only at the moment you expand a shortcut that contains <code>{{clipboard}}</code>, and only after you grant the clipboard permission. "Copy selected text", if you turn it on, writes your selection to the clipboard. It is off by default.</li>
 </ul>
 <p>All of this happens inside your browser. None of it is saved, except the text a shortcut inserts into the field you were typing in and a selection you choose to save as a snippet, and none of it is sent anywhere.</p>
